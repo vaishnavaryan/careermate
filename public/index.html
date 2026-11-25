@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerMate AI - Career & Placement Chatbot</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f5fa;
+      margin: 0;
+      padding: 25px;
+    }
+    .container {
+      max-width: 750px;
+      margin: 20px auto;
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 10px #dce2ec;
+    }
+    h1 { color: #1a4f8a; text-align: center; }
+    .topics { text-align: center; margin-bottom: 15px; }
+    .topics button {
+      margin: 4px;
+      padding: 8px 10px;
+      border: 1px solid #1a4f8a;
+      border-radius: 5px;
+      background: white;
+      color: #1a4f8a;
+      cursor: pointer;
+    }
+    #chat-box {
+      height: 330px;
+      overflow-y: auto;
+      border: 1px solid #ccc;
+      border-radius: 7px;
+      padding: 12px;
+      margin-bottom: 12px;
+      white-space: pre-wrap;
+    }
+    .user { color: #1a4f8a; margin: 10px 0; font-weight: bold; }
+    .bot { color: #222; margin: 10px 0; }
+    .error { color: #b00020; margin: 10px 0; }
+    form { display: flex; gap: 8px; }
+    input {
+      flex: 1;
+      min-width: 0;
+      padding: 12px;
+      border: 1px solid #bbb;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+    form button, #clear-btn {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 5px;
+      background: #1a4f8a;
+      color: white;
+      cursor: pointer;
+    }
+    #clear-btn { margin-top: 10px; background: #666; }
+    @media (max-width: 500px) {
+      body { padding: 10px; }
+      .container { padding: 13px; }
+      form { flex-direction: column; }
+      form button { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>CareerMate AI 🎓</h1>
+    <p style="text-align:center">Your AI Career and Placement Assistant</p>
+
+    <div class="topics">
+      <button type="button" data-question="Suggest career options for an MCA student.">Career Guidance</button>
+      <button type="button" data-question="Help me prepare a fresher resume.">Resume Help</button>
+      <button type="button" data-question="Give me five common HR interview questions.">Interview Prep</button>
+      <button type="button" data-question="Give me a 7-day aptitude practice plan.">Aptitude</button>
+      <button type="button" data-question="What technical skills should I learn for IT jobs?">Technical Skills</button>
+    </div>
+
+    <div id="chat-box">
+      <p class="bot">CareerMate AI: Hello! Ask me about careers, resumes, interviews, aptitude or technical skills.</p>
+    </div>
+
+    <form id="chat-form">
+      <input id="user-input" type="text" placeholder="Type your question..." required>
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+    <button id="clear-btn" type="button">Clear Chat</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

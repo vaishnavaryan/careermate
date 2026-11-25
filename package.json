@@ -1,0 +1,15 @@
+{
+  "name": "careermate-ai",
+  "version": "1.0.0",
+  "description": "Simple AI Career and Placement Chatbot",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "undici": "^8.13.1"
+  }
+}
